@@ -1,0 +1,151 @@
+#whatsapp { /* basic whatsapp button properties */
+  border-radius: 60px;
+  transition: all 0.6s;
+  padding: 8px;
+  height: 30px;
+  text-decoration: none;
+  display: table;
+}
+#whatsapp img, #whatsapp span{
+  display: table-cell;
+  vertical-align: middle;
+}
+#whatsapp span{
+  padding: 5px;
+}
+#whatsapp:hover{
+  background-color: greenyellow;
+  border-color: darkseagreen;
+}
+#instagram { /* here */
+  border-radius: 60px;
+  transition: all 0.6s;
+  padding: 8px;
+  height: 30px;
+  text-decoration: none;
+  display: table;
+}
+#instagram img, #instagram span{
+  display: table-cell;
+  vertical-align: middle;
+}
+#instagram span{
+  padding: 5px;
+}
+#instagram:hover{
+  background-color: #FFC0CB;
+  border-color: #E75480;
+}
+#telegram{
+  border-radius: 60px;
+  height: 30px;
+  transition: all 0.6s;
+  padding: 8px;
+  text-decoration: none;
+  display: table;
+}
+#telegram img, #telegram span{
+  display: table-cell;
+  vertical-align: middle;
+}
+#telegram span{
+  padding: 5px;
+}
+#telegram:hover{
+  background-color: deepskyblue;
+  border-color: blue;
+}
+#iWonderland {
+  position: relative;
+  top: 25px;
+  left: 25px;
+  width: 180px;
+  height: 180px;
+}
+#ournumber{
+  color: navy;
+}
+#external-profile-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 180px;
+  display: flex;
+  justify-content: space-between;
+  z-index: 100;
+  overflow: hidden;
+}
+#t-img, #w-img, #i-img {
+  height: 30px;
+  width: 30px;
+}
+#external-profile-header::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  backdrop-filter: blur(6px);
+  z-index: 0;
+  pointer-events: none;
+  /* Only show blur on top half */
+  -webkit-mask-image: linear-gradient(to bottom, black 0%, black 50%, transparent 50%, transparent 100%);
+  mask-image: linear-gradient(to bottom, black 0%, black 50%, transparent 50%, transparent 100%);
+}
+/* Ensure content stays above the blur layer */
+#external-profile-header > * {
+  position: relative;
+  z-index: 1;
+}
+#switch_languages_box{
+  position: relative;
+  display: flex;
+  right: 18px;
+  top: 8px;
+  width: 96px;
+  height: 35px;
+  background: transparent;
+  justify-content: space-between;
+  align-items: center;
+}
+#az_lang_switch, #ru_lang_switch{
+  font-size: 20px;
+}
+#content {
+  color: white;
+  margin-top: 200px; /* Replaces 'top: 200px' to prevent overlapping */
+  height: auto !important;      /* Tells the browser to grow naturally based on content */
+   /* OPTIONAL: Keeps it at least 1000px if content is short */
+}
+html {
+    background: linear-gradient(0deg, blue -70%, skyblue 80%) no-repeat;
+}
+html, body{
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+a {
+  text-decoration: none;
+}
+a:-webkit-any-link { 
+    color: white;
+    cursor: pointer;
+    text-decoration: none;
+}
+body {
+  font-family: "Nunito", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+}
+@media (max-width: 600px) {
+    .info-row {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+html {
+    min-width: 1536px;
+}
+
+body {
+    width: 1536px;
+    min-width: 1536px;
+    margin: 0;
+}
